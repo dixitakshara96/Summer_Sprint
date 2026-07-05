@@ -1,0 +1,7 @@
+.venv/
+venv/
+env/
+
+Social_Network_ads.csv
+data_set.csv
+data_set.xlsx
